@@ -1,4 +1,4 @@
-@../manga-meta/CLAUDE.md
+@../.github/CLAUDE.md
 
 ## manga-frontend
 
